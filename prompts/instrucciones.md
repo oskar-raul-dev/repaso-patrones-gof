@@ -65,13 +65,23 @@ Las rutas siguientes son relativas a este documento. Lee solo las guías pertine
 | Crear o completar la estructura base | [crear-estructura-base.md](crear-estructura-base.md) |
 | Discutir estructura, taxonomía y selección de diez | [discutir.md](discutir.md) |
 | Redactar un capítulo o entregable delimitado | [redactar.md](redactar.md) |
-| Historia, motivación y fundamentos | [teoria.md](teoria.md) |
+| Discutir y validar temas de bases teóricas | [discutir-bases-teoricas.md](discutir-bases-teoricas.md) |
+| Redactar un capítulo de bases teóricas | [redactar-bases-teoricas.md](redactar-bases-teoricas.md) |
+| Guía temática de historia, motivación y fundamentos | [teoria.md](teoria.md) |
 | Explicación de un patrón | [formato-patron.md](formato-patron.md) |
 | Ejercicios e implementaciones por lenguaje | [ejemplos.md](ejemplos.md) |
 | Selección y preparación de entrevistas | [entrevistas.md](entrevistas.md) |
-| Antipatrones y mal uso | [antipatrones.md](antipatrones.md) |
+| Discutir y validar temas de antipatrones | [discutir-antipatrones.md](discutir-antipatrones.md) |
+| Redactar un capítulo de antipatrones | [redactar-antipatrones.md](redactar-antipatrones.md) |
+| Guía temática de antipatrones y mal uso | [antipatrones.md](antipatrones.md) |
 
 Leer un prompt no autoriza ejecutar todas sus tareas. Una solicitud de discusión produce una propuesta; una solicitud de redacción o guardado autoriza ese trabajo acotado sin repetir confirmaciones ya resueltas. No interpretes el silencio como aprobación de decisiones pendientes.
+
+## Acuerdos de los bloques transversales
+
+En bases teóricas y antipatrones, los prompts específicos de discusión aplican el ciclo propuesta, validación, feedback, registro y cierre. Al activarlos se autoriza guardar en el README correspondiente los acuerdos que el usuario confirme, salvo que limite la sesión a discusión sin escritura. Registra temario aceptado, decisiones y pendientes; no confundas aceptación con contenido desarrollado ni inicies redacción al cerrar.
+
+Los prompts específicos de redacción desarrollan el capítulo solicitado según ese alcance y las instrucciones explícitas vigentes. Conservan número e ID, actualizan evidencia por columna y el resumen raíz afectado. No reabren decisiones confirmadas. Crear o actualizar estas plantillas no ejecuta su discusión ni aprueba temarios.
 
 ## Redacción y rigor
 

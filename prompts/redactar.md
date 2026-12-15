@@ -8,12 +8,12 @@ Consulta [crear-estructura-base.md](crear-estructura-base.md) para resolver `<fa
 
 | Entregable | Guía | Destino canónico |
 |---|---|---|
-| Teoría transversal | [teoria.md](teoria.md) | `00-bases-teoricas/NN-tema.md` |
+| Teoría transversal | [redactar-bases-teoricas.md](redactar-bases-teoricas.md), con [teoria.md](teoria.md) | `00-bases-teoricas/NN-tema.md` |
 | Explicación individual | [formato-patron.md](formato-patron.md) | `<familia>/<patron>/README.md` |
 | Práctica | [ejemplos.md](ejemplos.md) | `<familia>/<patron>/ejemplos/<lenguaje>/` o `ejercicios.md` |
 | Selección de diez | [entrevistas.md](entrevistas.md) | `patrones-principales.md` |
 | Preguntas y respuestas | [entrevistas.md](entrevistas.md) | `<familia>/<patron>/preguntas.md` y `respuestas.md` |
-| Antipatrones | [antipatrones.md](antipatrones.md) | `04-antipatrones/NN-tema.md` |
+| Antipatrones | [redactar-antipatrones.md](redactar-antipatrones.md), con [antipatrones.md](antipatrones.md) | `04-antipatrones/NN-tema.md` |
 
 ## Elaboración y revisión
 

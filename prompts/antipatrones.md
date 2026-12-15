@@ -4,6 +4,8 @@ Lee [instrucciones.md](instrucciones.md) y el contenido del patrón relacionado.
 
 La navegación y el seguimiento del bloque están en `04-antipatrones/README.md`. Usa [crear-estructura-base.md](crear-estructura-base.md) para las rutas e IDs de patrones relacionados. No generes subcapítulos de antipatrones al crear la estructura base: conserva «Pendiente de definir» hasta acordar su desglose.
 
+Para acordar temas y registrarlos en el README, usa [discutir-antipatrones.md](discutir-antipatrones.md). Para desarrollar un capítulo acordado, usa [redactar-antipatrones.md](redactar-antipatrones.md) junto con esta guía temática.
+
 ## Enfoque
 
 Distingue un antipatrón reconocido, un olor de diseño y un uso inadecuado de un patrón. No inventes nombres como si pertenecieran a un catálogo canónico ni declares que un patrón es siempre un antipatrón. Si empleas una etiqueta didáctica propia, indícalo.

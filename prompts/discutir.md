@@ -2,6 +2,8 @@
 
 Lee [instrucciones.md](instrucciones.md), el README del alcance solicitado y las decisiones disponibles.
 
+Para los bloques transversales, utiliza los ciclos completos de [discutir-bases-teoricas.md](discutir-bases-teoricas.md) o [discutir-antipatrones.md](discutir-antipatrones.md). Incluyen validación del tema, loop de feedback, registro de acuerdos confirmados en el README y cierre sin iniciar redacción.
+
 ## Propuesta de trabajo
 
 Identifica si se discute la estructura general, teoría transversal, una familia, un patrón, ejemplos, entrevistas o antipatrones. Conserva los tres capítulos confirmados y no conviertas cada sesión en una revisión del proyecto completo.

@@ -4,6 +4,8 @@ Lee [instrucciones.md](instrucciones.md). Desarrolla solo el tema pedido bajo `0
 
 La navegación y el seguimiento del bloque están en `00-bases-teoricas/README.md`. La estructura inicial se describe en [crear-estructura-base.md](crear-estructura-base.md); no crea automáticamente capítulos teóricos.
 
+Para acordar temas y registrarlos en el README, usa [discutir-bases-teoricas.md](discutir-bases-teoricas.md). Para desarrollar un capítulo acordado, usa [redactar-bases-teoricas.md](redactar-bases-teoricas.md) junto con esta guía temática.
+
 ## Contenidos propuestos
 
 - Historia: antecedentes del concepto de patrón, influencia de Christopher Alexander y contexto de la obra de Erich Gamma, Richard Helm, Ralph Johnson y John Vlissides. Verifica fechas, edición y atribuciones antes de incluirlas.
