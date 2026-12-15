@@ -1,0 +1,110 @@
+# Sistema operativo
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+Thumbs.db
+Desktop.ini
+
+# IDE y editores
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.code-workspace
+.project
+.classpath
+.settings/
+.factorypath
+.metadata/
+.recommenders/
+nbproject/private/
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Cachés, logs, temporales y cobertura
+.cache/
+.tmp/
+tmp/
+*.log
+logs/
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+*.lcov
+
+# Configuración local y secretos
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Java / Maven / Gradle
+*.class
+*.war
+*.ear
+*.hprof
+hs_err_pid*
+replay_pid*
+target/
+.gradle/
+.kotlin/
+build/
+out/
+# Conservar wrappers y dependencias JAR que los ejemplos necesiten versionar.
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.tox/
+.nox/
+.hypothesis/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+.ipynb_checkpoints/
+
+# Go
+*.test
+*.prof
+coverage.out
+# Los binarios se generan preferentemente en bin/.
+bin/
+
+# TypeScript / Node.js
+node_modules/
+dist/
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/install-state.gz
+.yarn/build-state.yml
+.pnp.*
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.turbo/
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.vite/
+.nyc_output/
+# Los lockfiles y archivos de configuración del proyecto se versionan.
