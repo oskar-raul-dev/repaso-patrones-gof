@@ -2,17 +2,17 @@
 
 Lee [instrucciones.md](instrucciones.md), el README correspondiente y las decisiones del capítulo. Identifica familia, patrón y entregable solicitado. Si ya existe una estructura aprobada, desarrolla directamente el alcance pedido.
 
-Consulta [crear-estructura-base.md](crear-estructura-base.md) para resolver `<familia>/<patron>` según el catálogo de 5 creacionales, 7 estructurales y 11 de comportamiento. Crear un README vacío no cuenta como redacción.
+Consulta [crear-estructura-base.md](crear-estructura-base.md) para resolver `<familia>/<NN-patron>` según el catálogo de 5 creacionales, 7 estructurales y 11 de comportamiento. Crear un README vacío no cuenta como redacción.
 
 ## Selección de guía
 
 | Entregable | Guía | Destino canónico |
 |---|---|---|
 | Teoría transversal | [redactar-bases-teoricas.md](redactar-bases-teoricas.md), con [teoria.md](teoria.md) | `00-bases-teoricas/NN-tema.md` |
-| Explicación individual | [formato-patron.md](formato-patron.md) | `<familia>/<patron>/README.md` |
-| Práctica | [ejemplos.md](ejemplos.md) | `<familia>/<patron>/ejemplos/<lenguaje>/` o `ejercicios.md` |
+| Explicación individual | [formato-patron.md](formato-patron.md) | `<familia>/<NN-patron>/README.md` |
+| Práctica | [ejemplos.md](ejemplos.md) | `<familia>/<NN-patron>/ejemplos/<lenguaje>/` o `ejercicios.md` |
 | Selección de diez | [entrevistas.md](entrevistas.md) | `patrones-principales.md` |
-| Preguntas y respuestas | [entrevistas.md](entrevistas.md) | `<familia>/<patron>/preguntas.md` y `respuestas.md` |
+| Preguntas y respuestas | [entrevistas.md](entrevistas.md) | `<familia>/<NN-patron>/preguntas.md` y `respuestas.md` |
 | Antipatrones | [redactar-antipatrones.md](redactar-antipatrones.md), con [antipatrones.md](antipatrones.md) | `04-antipatrones/NN-tema.md` |
 
 ## Elaboración y revisión

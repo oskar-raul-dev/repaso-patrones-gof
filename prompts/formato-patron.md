@@ -2,7 +2,7 @@
 
 Lee [instrucciones.md](instrucciones.md). Redacta el README del patrón solicitado; no generes automáticamente ejercicios, implementaciones ni entrevistas.
 
-Resuelve el ID y la ruta `<familia>/<patron>/README.md` mediante [crear-estructura-base.md](crear-estructura-base.md). El README inicial puede estar vacío: al redactarlo incorpora toda la navegación y el seguimiento. Conserva `ejemplos/` para implementaciones e `img/` para diagramas y fuentes.
+Resuelve el ID y la ruta `<familia>/<NN-patron>/README.md` mediante [crear-estructura-base.md](crear-estructura-base.md). El README inicial puede estar vacío: al redactarlo incorpora toda la navegación y el seguimiento. Conserva `ejemplos/` para implementaciones e `img/` para diagramas y fuentes.
 
 ## Estructura de la explicación
 

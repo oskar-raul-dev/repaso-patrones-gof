@@ -31,16 +31,16 @@ repaso-patrones-gof/
     NN-tema.md                     # Solo al desarrollar un tema aprobado
   01-creacionales/
     README.md
-    <patron>/                      # 5 patrones
+    <NN-patron>/                      # 5 patrones
       README.md
       ejemplos/{java,cpp,csharp,go,php,typescript,javascript}/
       img/
   02-estructurales/
     README.md
-    <patron>/                      # 7 patrones; misma estructura interna
+    <NN-patron>/                      # 7 patrones; misma estructura interna
   03-comportamiento/
     README.md
-    <patron>/                      # 11 patrones; misma estructura interna
+    <NN-patron>/                      # 11 patrones; misma estructura interna
   04-antipatrones/
     README.md
     NN-tema.md                     # Solo al desarrollar un tema aprobado

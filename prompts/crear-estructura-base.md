@@ -16,13 +16,13 @@ repaso-patrones-gof/
 │   └── README.md
 ├── 01-creacionales/
 │   ├── README.md
-│   └── <patron>/                    # Cinco patrones según la tabla canónica
+│   └── <NN-patron>/                    # Cinco patrones según la tabla canónica
 ├── 02-estructurales/
 │   ├── README.md
-│   └── <patron>/                    # Siete patrones según la tabla canónica
+│   └── <NN-patron>/                    # Siete patrones según la tabla canónica
 ├── 03-comportamiento/
 │   ├── README.md
-│   └── <patron>/                    # Once patrones según la tabla canónica
+│   └── <NN-patron>/                    # Once patrones según la tabla canónica
 └── 04-antipatrones/
     └── README.md
 ```
@@ -33,34 +33,34 @@ Esta tabla fija la relación entre ID, nombre y directorio. No añadas números 
 
 | ID | Patrón | Directorio relativo a la raíz |
 |---|---|---|
-| CR01 | Abstract Factory | `01-creacionales/abstract-factory/` |
-| CR02 | Builder | `01-creacionales/builder/` |
-| CR03 | Factory Method | `01-creacionales/factory-method/` |
-| CR04 | Prototype | `01-creacionales/prototype/` |
-| CR05 | Singleton | `01-creacionales/singleton/` |
-| ES01 | Adapter | `02-estructurales/adapter/` |
-| ES02 | Bridge | `02-estructurales/bridge/` |
-| ES03 | Composite | `02-estructurales/composite/` |
-| ES04 | Decorator | `02-estructurales/decorator/` |
-| ES05 | Facade | `02-estructurales/facade/` |
-| ES06 | Flyweight | `02-estructurales/flyweight/` |
-| ES07 | Proxy | `02-estructurales/proxy/` |
-| CO01 | Chain of Responsibility | `03-comportamiento/chain-of-responsibility/` |
-| CO02 | Command | `03-comportamiento/command/` |
-| CO03 | Interpreter | `03-comportamiento/interpreter/` |
-| CO04 | Iterator | `03-comportamiento/iterator/` |
-| CO05 | Mediator | `03-comportamiento/mediator/` |
-| CO06 | Memento | `03-comportamiento/memento/` |
-| CO07 | Observer | `03-comportamiento/observer/` |
-| CO08 | State | `03-comportamiento/state/` |
-| CO09 | Strategy | `03-comportamiento/strategy/` |
-| CO10 | Template Method | `03-comportamiento/template-method/` |
-| CO11 | Visitor | `03-comportamiento/visitor/` |
+| CR01 | Abstract Factory | `01-creacionales/01-abstract-factory/` |
+| CR02 | Builder | `01-creacionales/02-builder/` |
+| CR03 | Factory Method | `01-creacionales/03-factory-method/` |
+| CR04 | Prototype | `01-creacionales/04-prototype/` |
+| CR05 | Singleton | `01-creacionales/05-singleton/` |
+| ES01 | Adapter | `02-estructurales/01-adapter/` |
+| ES02 | Bridge | `02-estructurales/02-bridge/` |
+| ES03 | Composite | `02-estructurales/03-composite/` |
+| ES04 | Decorator | `02-estructurales/04-decorator/` |
+| ES05 | Facade | `02-estructurales/05-facade/` |
+| ES06 | Flyweight | `02-estructurales/06-flyweight/` |
+| ES07 | Proxy | `02-estructurales/07-proxy/` |
+| CO01 | Chain of Responsibility | `03-comportamiento/01-chain-of-responsibility/` |
+| CO02 | Command | `03-comportamiento/02-command/` |
+| CO03 | Interpreter | `03-comportamiento/03-interpreter/` |
+| CO04 | Iterator | `03-comportamiento/04-iterator/` |
+| CO05 | Mediator | `03-comportamiento/05-mediator/` |
+| CO06 | Memento | `03-comportamiento/06-memento/` |
+| CO07 | Observer | `03-comportamiento/07-observer/` |
+| CO08 | State | `03-comportamiento/08-state/` |
+| CO09 | Strategy | `03-comportamiento/09-strategy/` |
+| CO10 | Template Method | `03-comportamiento/10-template-method/` |
+| CO11 | Visitor | `03-comportamiento/11-visitor/` |
 
 ## Estructura dentro de cada patrón
 
 ```text
-<familia>/<patron>/
+<familia>/<NN-patron>/
 ├── README.md
 ├── ejemplos/
 │   ├── java/.gitkeep

@@ -2,7 +2,7 @@
 
 Lee [instrucciones.md](instrucciones.md) y las decisiones sobre la selección. Diferencia crear una lista priorizada de redactar preguntas o respuestas: no generes todos esos entregables si se pide uno.
 
-Usa los IDs y rutas de [crear-estructura-base.md](crear-estructura-base.md). Los futuros `preguntas.md` y `respuestas.md` van en `<familia>/<patron>/`, junto al README; no en carpetas adicionales. Los README vacíos y directorios reservados no acreditan teoría, ejemplos ni entrevistas.
+Usa los IDs y rutas de [crear-estructura-base.md](crear-estructura-base.md). Los futuros `preguntas.md` y `respuestas.md` van en `<familia>/<NN-patron>/`, junto al README; no en carpetas adicionales. Los README vacíos y directorios reservados no acreditan teoría, ejemplos ni entrevistas.
 
 ## Selección de diez
 
