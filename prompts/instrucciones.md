@@ -99,4 +99,4 @@ Los resúmenes generales enlazan el seguimiento detallado. Si faltan entregables
 4. Revisa exactitud, enlaces, IDs, diagramas y estado de seguimiento. Para código, ejecuta las comprobaciones pertinentes cuando el entorno lo permita y registra qué se comprobó realmente.
 5. Entrega rutas y alcance completado; identifica limitaciones materiales y presenta contenido nuevo como borrador salvo petición de versión final.
 
-Crea commits separados por tarea, con mensajes en inglés y sin atribuciones ni trailers de herramientas de IA. No incluyas cambios ajenos en un commit. Si existe un `AGENTS.md` aplicable a este proyecto, consulta también sus instrucciones; no presupongas que existe ni importes el de otro repositorio.
+Crea commits separados por tarea, con mensajes en inglés y sin atribuciones ni trailers de herramientas de IA. Omite siempre la línea `Co-Authored-By:`. No incluyas cambios ajenos en un commit. Si existe un `AGENTS.md` aplicable a este proyecto, consulta también sus instrucciones; no presupongas que existe ni importes el de otro repositorio.
